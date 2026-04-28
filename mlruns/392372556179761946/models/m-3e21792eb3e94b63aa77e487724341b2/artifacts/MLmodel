@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/ASUS/ml_project/mlruns/392372556179761946/models/m-3e21792eb3e94b63aa77e487724341b2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-3e21792eb3e94b63aa77e487724341b2
+model_size_bytes: 151125
+model_uuid: m-3e21792eb3e94b63aa77e487724341b2
+prompts: null
+run_id: 2fad6a43ff994231b4f4eeebe043bfcf
+utc_time_created: '2026-04-28 07:47:06.382286'

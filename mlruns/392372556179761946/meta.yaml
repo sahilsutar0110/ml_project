@@ -1,0 +1,8 @@
+artifact_location: file:C:/Users/ASUS/ml_project/mlruns/392372556179761946
+creation_time: 1777362425647
+experiment_id: '392372556179761946'
+last_update_time: 1777362425647
+lifecycle_stage: active
+name: iris_classifier
+trace_location: null
+workspace: default

@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/ASUS/ml_project/mlruns/392372556179761946/models/m-3e21792eb3e94b63aa77e487724341b2/artifacts
+creation_timestamp: 1777362426321
+experiment_id: '392372556179761946'
+last_updated_timestamp: 1777362433511
+model_id: m-3e21792eb3e94b63aa77e487724341b2
+model_type: null
+name: model
+source_run_id: 2fad6a43ff994231b4f4eeebe043bfcf
+status: 2
+status_message: null

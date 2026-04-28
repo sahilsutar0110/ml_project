@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/ASUS/ml_project/mlruns/392372556179761946/2fad6a43ff994231b4f4eeebe043bfcf/artifacts
+end_time: 1777362433573
+entry_point_name: ''
+experiment_id: '392372556179761946'
+lifecycle_stage: active
+run_id: 2fad6a43ff994231b4f4eeebe043bfcf
+run_name: suave-mare-59
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777362426028
+status: 3
+tags: []
+user_id: ASUS
